@@ -1,0 +1,10 @@
+# Serving dependencies of model 1.1.0 (versions used to export pipeline.joblib), unchanged from model 1.0.0.
+# Python 3.11. Install: pip install -r requirements-model.txt
+scikit-learn==1.9.1
+xgboost==3.2.0
+pandas==3.1.2
+numpy==2.4.6
+joblib==1.6.0
+scipy==1.17.1
+threadpoolctl==3.8.0
+# To load pipeline.joblib, readmission_v11.py must sit in the same folder (it holds the feature step RawFeatures).

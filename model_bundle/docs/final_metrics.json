@@ -1,0 +1,142 @@
+{
+  "version": "readmission-ds-v1.2-final",
+  "model": "XGBoost (400 trees, depth 5, lr 0.05), 38 raw inputs (team: the 37-input version, 41 minus 4)",
+  "inputs": [
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "age",
+    "admission_type_id",
+    "discharge_disposition_id",
+    "admission_source_id",
+    "medical_specialty",
+    "diag_1",
+    "diag_2",
+    "diag_3",
+    "A1Cresult",
+    "metformin",
+    "repaglinide",
+    "nateglinide",
+    "chlorpropamide",
+    "glimepiride",
+    "acetohexamide",
+    "glipizide",
+    "glyburide",
+    "tolbutamide",
+    "pioglitazone",
+    "rosiglitazone",
+    "acarbose",
+    "miglitol",
+    "troglitazone",
+    "tolazamide",
+    "insulin",
+    "glyburide-metformin",
+    "glipizide-metformin",
+    "glimepiride-pioglitazone",
+    "metformin-rosiglitazone",
+    "metformin-pioglitazone"
+  ],
+  "dropped_inputs": [
+    "max_glu_serum",
+    "diabetesMed",
+    "change",
+    "n_meds_changed"
+  ],
+  "environment": {
+    "python": "3.11.15",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  },
+  "threshold": 0.16,
+  "threshold_rule": "minimum cost at 5 : 1 (missed : extra call) on validation; grid 0.020 to 0.600 step 0.005; flag rate reported, not targeted",
+  "cv_shared_folds_this_env": {
+    "pr_auc": 0.229,
+    "roc_auc": 0.6695,
+    "pr_auc_per_fold": [
+      0.2371,
+      0.2221,
+      0.2373,
+      0.2263,
+      0.2222
+    ]
+  },
+  "validation_at_threshold": {
+    "roc_auc": 0.6832,
+    "pr_auc": 0.2444,
+    "recall": 0.3711,
+    "precision": 0.2444,
+    "f1": 0.2947,
+    "flag_rate": 0.1728
+  },
+  "test": {
+    "roc_auc": 0.6688,
+    "pr_auc": 0.2271,
+    "recall": 0.3308,
+    "precision": 0.2207,
+    "f1": 0.2647,
+    "flag_rate": 0.1709
+  },
+  "test_ci95": {
+    "roc_auc": [
+      0.6543,
+      0.6838
+    ],
+    "pr_auc": [
+      0.2041,
+      0.2537
+    ],
+    "recall": [
+      0.3017,
+      0.3589
+    ],
+    "precision": [
+      0.2016,
+      0.2386
+    ],
+    "f1": [
+      0.2428,
+      0.2856
+    ],
+    "flag_rate": [
+      0.1619,
+      0.1801
+    ]
+  },
+  "test_confusion": {
+    "tn": 11222,
+    "fp": 1985,
+    "fn": 1137,
+    "tp": 562
+  },
+  "test_cost_units_5to1": {
+    "model": 7670,
+    "flag_nobody": 8495,
+    "flag_everyone": 13207
+  },
+  "test_calibration": {
+    "mean_predicted": 0.1123,
+    "observed": 0.114,
+    "max_decile_gap": 0.0145
+  },
+  "test_time_thirds_roc_auc": {
+    "early": 0.6815,
+    "middle": 0.6708,
+    "late": 0.653
+  },
+  "test_missed_with_no_prior_inpatient": 0.6561,
+  "test_caught_with_no_prior_inpatient": 0.2171,
+  "rows": {
+    "train": 69538,
+    "validation": 14899,
+    "test": 14906
+  },
+  "model_sha256": "e0d92478a2f11223be368fd74a9f2503e3b3f0ae25e1e360ae895bf366ece942"
+}

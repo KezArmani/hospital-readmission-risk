@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "probability_readmit_30d": 0.1044,
+  "predicted_class": 0,
+  "threshold": 0.16,
+  "message": "Estimated risk is below the follow-up threshold.",
+  "model_version": "readmission-ds-v1.2-final",
+  "risk_percent": 10.4,
+  "threshold_percent": 16.0,
+  "display": {
+    "headline": "Estimated 30-day readmission risk: 10.4%",
+    "decision": "Below the follow-up threshold (16%).",
+    "reference": "Average for all discharges: 11.4%."
+  },
+  "display_text": "Estimated 30-day readmission risk: 10.4%. Below the follow-up threshold (16%). Average for all discharges: 11.4%.",
+  "disclaimer": "Learning prototype only. This estimate describes statistical associations in historical data and is not a diagnosis, treatment recommendation or clinical instruction."
+}

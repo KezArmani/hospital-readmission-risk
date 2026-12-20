@@ -1,0 +1,15 @@
+{
+  "version": "readmission-ds-v1.2-final",
+  "threshold": 0.16,
+  "rule": "minimum cost at 5 : 1 (missed : extra call) on validation; grid 0.020 to 0.600 step 0.005; flag rate reported, not targeted",
+  "validation_at_threshold": {
+    "roc_auc": 0.6832,
+    "pr_auc": 0.2444,
+    "recall": 0.3711,
+    "precision": 0.2444,
+    "f1": 0.2947,
+    "flag_rate": 0.1728
+  },
+  "model_sha256": "e0d92478a2f11223be368fd74a9f2503e3b3f0ae25e1e360ae895bf366ece942",
+  "test_loaded": false
+}

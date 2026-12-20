@@ -1,0 +1,45 @@
+field,status,type,default,allowed
+time_in_hospital,required,number,,1 to 14
+num_lab_procedures,required,number,,0 to 258
+num_procedures,required,number,,0 to 12
+num_medications,required,number,,0 to 162
+number_outpatient,required,number,,0 to 84
+number_emergency,required,number,,0 to 84
+number_inpatient,required,number,,0 to 38
+number_diagnoses,required,number,,0 to 32
+age,required,text,,"[0-10), [10-20), [20-30), [30-40), [40-50), [50-60), [60-70), [70-80), [80-90), [90-100)"
+admission_type_id,required,integer code,,"1, 2, 3, 4, 5, 6, 7, 8"
+discharge_disposition_id,required,integer code,,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 18, 22, 23, 24, 25, 27, 28"
+admission_source_id,required,integer code,,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 17, 20, 22, 25"
+medical_specialty,optional,text,?,
+diag_1,required,text,,
+diag_2,optional,text,?,
+diag_3,optional,text,?,
+A1Cresult,optional,text,None,">7, >8, None, Norm"
+metformin,optional,text,No,"Down, No, Steady, Up"
+repaglinide,optional,text,No,"Down, No, Steady, Up"
+nateglinide,optional,text,No,"Down, No, Steady, Up"
+chlorpropamide,optional,text,No,"No, Steady, Up"
+glimepiride,optional,text,No,"Down, No, Steady, Up"
+acetohexamide,optional,text,No,No
+glipizide,optional,text,No,"Down, No, Steady, Up"
+glyburide,optional,text,No,"Down, No, Steady, Up"
+tolbutamide,optional,text,No,"No, Steady"
+pioglitazone,optional,text,No,"Down, No, Steady, Up"
+rosiglitazone,optional,text,No,"Down, No, Steady, Up"
+acarbose,optional,text,No,"Down, No, Steady, Up"
+miglitol,optional,text,No,"Down, No, Steady"
+troglitazone,optional,text,No,"No, Steady"
+tolazamide,optional,text,No,"No, Steady"
+insulin,optional,text,No,"Down, No, Steady, Up"
+glyburide-metformin,optional,text,No,"Down, No, Steady, Up"
+glipizide-metformin,optional,text,No,"No, Steady"
+glimepiride-pioglitazone,optional,text,No,"No, Steady"
+metformin-rosiglitazone,optional,text,No,"No, Steady"
+metformin-pioglitazone,optional,text,No,No
+gender,"accepted, not used",text,,"Female, Male"
+max_glu_serum,"accepted, not used",text,,">200, >300, None, Norm"
+change,"accepted, not used",text,,"Ch, No"
+diabetesMed,"accepted, not used",text,,"No, Yes"
+examide,"accepted, not used",text,,No
+citoglipton,"accepted, not used",text,,No

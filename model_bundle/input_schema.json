@@ -1,0 +1,398 @@
+{
+  "title": "ReadmissionRequest v1.2-final (team model)",
+  "type": "object",
+  "required": [
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "age",
+    "admission_type_id",
+    "discharge_disposition_id",
+    "admission_source_id",
+    "diag_1"
+  ],
+  "properties": {
+    "time_in_hospital": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 14
+    },
+    "num_lab_procedures": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 258
+    },
+    "num_procedures": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 12
+    },
+    "num_medications": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 162
+    },
+    "number_outpatient": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 84
+    },
+    "number_emergency": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 84
+    },
+    "number_inpatient": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 38
+    },
+    "number_diagnoses": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 32
+    },
+    "admission_type_id": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "discharge_disposition_id": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        15,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28
+      ]
+    },
+    "admission_source_id": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        20,
+        22,
+        25
+      ]
+    },
+    "age": {
+      "type": "string",
+      "enum": [
+        "[0-10)",
+        "[10-20)",
+        "[20-30)",
+        "[30-40)",
+        "[40-50)",
+        "[50-60)",
+        "[60-70)",
+        "[70-80)",
+        "[80-90)",
+        "[90-100)"
+      ]
+    },
+    "A1Cresult": {
+      "type": "string",
+      "enum": [
+        ">7",
+        ">8",
+        "None",
+        "Norm"
+      ],
+      "default": "None"
+    },
+    "metformin": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "repaglinide": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "nateglinide": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "chlorpropamide": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "glimepiride": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "acetohexamide": {
+      "type": "string",
+      "enum": [
+        "No"
+      ],
+      "default": "No"
+    },
+    "glipizide": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "glyburide": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "tolbutamide": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "pioglitazone": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "rosiglitazone": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "acarbose": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "miglitol": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "troglitazone": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "tolazamide": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "insulin": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "glyburide-metformin": {
+      "type": "string",
+      "enum": [
+        "Down",
+        "No",
+        "Steady",
+        "Up"
+      ],
+      "default": "No"
+    },
+    "glipizide-metformin": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "glimepiride-pioglitazone": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "metformin-rosiglitazone": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Steady"
+      ],
+      "default": "No"
+    },
+    "metformin-pioglitazone": {
+      "type": "string",
+      "enum": [
+        "No"
+      ],
+      "default": "No"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "Female",
+        "Male"
+      ]
+    },
+    "max_glu_serum": {
+      "type": "string",
+      "enum": [
+        ">200",
+        ">300",
+        "None",
+        "Norm"
+      ]
+    },
+    "change": {
+      "type": "string",
+      "enum": [
+        "Ch",
+        "No"
+      ]
+    },
+    "diabetesMed": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Yes"
+      ]
+    },
+    "examide": {
+      "type": "string",
+      "enum": [
+        "No"
+      ]
+    },
+    "citoglipton": {
+      "type": "string",
+      "enum": [
+        "No"
+      ]
+    },
+    "diag_1": {
+      "type": "string",
+      "description": "ICD-9-CM code, '?' if unknown"
+    },
+    "diag_2": {
+      "type": "string",
+      "description": "ICD-9-CM code, '?' if unknown",
+      "default": "?"
+    },
+    "diag_3": {
+      "type": "string",
+      "description": "ICD-9-CM code, '?' if unknown",
+      "default": "?"
+    },
+    "medical_specialty": {
+      "type": "string",
+      "description": "as written in the source file, '?' if not recorded",
+      "default": "?"
+    }
+  }
+}
